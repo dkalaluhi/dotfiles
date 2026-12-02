@@ -15,6 +15,8 @@ brew "fzf"
 brew "gh"
 # GNU Privacy Guard (OpenPGP)
 brew "gnupg"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
 # Kubernetes CLI To Manage Your Clusters In Style!
 brew "k9s"
 # Polyglot runtime manager (asdf rust clone)
@@ -23,11 +25,13 @@ brew "mise"
 brew "ripgrep"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
 # Instruqt CLI
 brew "instruqt/tap/instruqt", trusted: true
 # Display management tool
 cask "betterdisplay"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Virtual Audio Driver
 cask "blackhole-2ch"
@@ -57,7 +61,10 @@ cask "raindropio"
 cask "slack"
 # Open-source code editor
 cask "visual-studio-code"
+# Video communication and virtual meeting platform
+cask "zoom"
 vscode "hashicorp.terraform"
 vscode "openai.chatgpt"
 vscode "openai.codex-audio"
 vscode "vstirbu.vscode-mermaid-preview"
+go "github.com/bootdotdev/bootdev"
